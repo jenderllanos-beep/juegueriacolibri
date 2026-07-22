@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@layer base {
+  * {
+    font-family: 'Montserrat', sans-serif !important;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Custom glow and smooth animation helpers */
+@keyframes pulseSlow {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.85; transform: scale(1.02); }
+}
+
+.animate-pulse-slow {
+  animation: pulseSlow 3s ease-in-out infinite;
+}
+
