@@ -21,22 +21,8 @@ export const FloatingPhoneWidget: React.FC<FloatingPhoneWidgetProps> = ({ onOpen
   return (
     <>
       {/* Floating Widget for Desktop & Tablet (Bottom Right) */}
-      <div className="fixed bottom-6 right-6 z-50 hidden sm:flex flex-col items-end gap-3 group">
-        
-        {/* Hover Location Tooltip */}
-        <div className="bg-[#242722] text-[#FDFCF8] border border-[#25D366]/40 p-3.5 rounded-2xl shadow-2xl space-y-1 text-right text-xs transition-all duration-300 transform group-hover:scale-105 border-r-4 border-r-[#25D366]">
-          <div className="flex items-center justify-end gap-1.5 text-[#D4E8D0] font-extrabold">
-            <MapPin className="w-3.5 h-3.5 text-[#25D366] shrink-0" />
-            <span>{LOCATION_DATA.city}: {LOCATION_DATA.address}</span>
-          </div>
-          <p className="text-[#8BA888] font-semibold text-[11px] flex items-center justify-end gap-1">
-            <Clock className="w-3 h-3" /> {LOCATION_DATA.hours}
-          </p>
-        </div>
-
-        {/* Floating WhatsApp Pill & Bubble */}
-        <div className="flex items-center gap-2">
-          {/* Quick Call Button */}
+      <div className="fixed bottom-6 right-6 z-50 hidden sm:flex items-center gap-2">
+        {/* Quick Call Button */}
           <a
             href={`tel:${LOCATION_DATA.phone}`}
             className="flex items-center gap-2 bg-[#242722] hover:bg-[#32362F] text-[#FDFCF8] font-black px-3.5 py-3 rounded-2xl border border-[#8BA888]/40 shadow-xl transition-transform hover:scale-105 text-xs"
@@ -63,7 +49,6 @@ export const FloatingPhoneWidget: React.FC<FloatingPhoneWidgetProps> = ({ onOpen
             </button>
           </div>
         </div>
-      </div>
 
       {/* Floating Bar for Mobile (Bottom Bar) */}
       <div className="fixed bottom-0 left-0 right-0 z-50 p-2.5 bg-[#1A1C19]/95 border-t border-[#32362F] backdrop-blur-lg sm:hidden shadow-2xl">

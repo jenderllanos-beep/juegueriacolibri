@@ -16,7 +16,6 @@ import { FaqSection } from './components/FaqSection';
 import { AboutCreatorSection } from './components/AboutCreatorSection';
 import { FinalCtaSection } from './components/FinalCtaSection';
 import { OrderModal } from './components/OrderModal';
-import { FloatingPhoneWidget } from './components/FloatingPhoneWidget';
 import { imgFondoFrutas } from './data/landingData';
 
 export default function App() {
@@ -112,9 +111,6 @@ export default function App() {
 
       {/* Interactive Order Modal */}
       <OrderModal isOpen={isOrderModalOpen} onClose={handleCloseOrderModal} />
-
-      {/* Floating WhatsApp Phone Widget (0980414262) */}
-      <FloatingPhoneWidget onOpenOrderModal={handleOpenOrderModal} />
     </div>
   );
 }
